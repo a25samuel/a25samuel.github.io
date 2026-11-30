@@ -633,10 +633,9 @@ body.receta {
     line-height: 1.6;                    /* Aumenta el interlineado para leer mejor los ingredientes y pasos */
 }
 
-/* Elementos individuales de las listas de ingredientes y preparación */
-.receta article li {
-    display: list-item;                  /* Fuerza a que vuelvan a verse los puntos o números de cada paso */
-    margin-bottom: 6px;                  /* Deja 6px de separación entre un ingrediente/paso y el siguiente */
+/* Viñetas cuadradas para las listas no ordenadas dentro de las recetas */
+.receta article ul {
+    list-style-type: square;                     /* Cambia el círculo por defecto de las listas por un cuadrado */
 }
 
 /* Fotografía del plato dentro de la receta */
@@ -942,4 +941,13 @@ body.horario-culinaria {
     margin: 20px auto;                           /* Centra el bloque horizontalmente y deja margen arriba y abajo */
     font-size: 1.1rem;                           /* Aumenta ligeramente el tamaño de la letra usando unidad rem */
     color: #f3d2d5;                              /* Aplica un tono blanco rosado suave que destaca sobre el fondo */
+}
+
+
+
+/* Reseteo global de márgenes y rellenos al comienzo de la hoja de estilos */
+* {
+    margin: 0;                               /* Elimina los márgenes exteriores por defecto de todos los elementos */
+    padding: 0;                              /* Elimina los rellenos interiores por defecto */
+    box-sizing: border-box;                  /* Incluye el borde y el relleno dentro del ancho total de cada caja */
 }
