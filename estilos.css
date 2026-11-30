@@ -933,3 +933,13 @@ body.horario-culinaria {
     padding: 15px;             /* Espacio interior */
     margin-top: 30px;          /* Separación respecto a la tabla */
 }
+
+
+
+/* Estilo único mediante ID para el texto de bienvenida de La Culinaria */
+#bienvenida {
+    max-width: 750px;                            /* Limita el ancho del párrafo para que sea más cómodo de leer */
+    margin: 20px auto;                           /* Centra el bloque horizontalmente y deja margen arriba y abajo */
+    font-size: 1.1rem;                           /* Aumenta ligeramente el tamaño de la letra usando unidad rem */
+    color: #f3d2d5;                              /* Aplica un tono blanco rosado suave que destaca sobre el fondo */
+}
