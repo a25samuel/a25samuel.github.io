@@ -619,10 +619,10 @@ body.receta {
     background-color: #2c1212;           /* Fondo burdeos muy oscuro para destacar el contenido */
     border: 1px solid #ffffff;           /* Borde fino de color blanco alrededor de la caja */
     border-radius: 10px;                 /* Redondea las esquinas de la tarjeta */
-    padding: 20px;                       /* Espacio interior para que el texto no toque el borde */
-    margin: 20px auto;                   /* 20px arriba/abajo y 'auto' a los lados para centrarla */
+    padding: 1.5em;                     /* Espacio interior proporcional al tamaño de letra actual */                                  /* Espacio interior proporcional al tamaño de letra actual */
+    margin: 1.5rem auto;                 /* 1.5rem de margen arriba y abajo, centrado a los lados */
     max-width: 700px;                    /* Ancho máximo de 700px para facilitar la lectura */
-}
+}  
 
 /* Aquí pisamos la barra azul de los <ul> generales */
 .receta article ul,
